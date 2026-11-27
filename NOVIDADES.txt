@@ -1,0 +1,1 @@
+3.0: Importação local XLSX sem bibliotecas externas; atalho de download Google Planilhas; painel com gráficos de vendas mensais, situação de grupos e capital sem giro; melhorias visuais; preservação das funcionalidades anteriores. Importação testada com o arquivo enviado em navegador isolado (1256 produtos). Persistência em hospedagem e acesso Google não verificados.

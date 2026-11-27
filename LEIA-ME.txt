@@ -1,0 +1,6 @@
+AF STOCK 3.0 — Projeto acadêmico
+Abra index.html no Chrome ou Edge atualizado. A demonstração é fictícia.
+Google Planilhas: clique no botão, cole o link privado e confirme (abre o download do Excel com sua sessão Google). Depois clique Importar Excel e selecione o XLSX. Também pode baixar manualmente em Arquivo > Fazer download > Microsoft Excel. Não há sincronização automática nem escrita na planilha original.
+A importação lê Estoque e Vendas no formato AF Motos; não importa dados de clientes. A data de referência é a data local da importação. Códigos duplicados ficam sinalizados e suas vendas não são atribuídas. Confirme grupos de equivalência e saldos físicos. A importação substitui a base local, inclusive pedidos e ajustes: faça backup JSON antes.
+Dados ficam no navegador, sem login ou sincronização entre dispositivos. Não publique base-real.json. A versão pública usa demonstração. Relatórios PDF via impressão. Catálogos e comparação automática de preços não implementados. Histórico mensal não é previsão sazonal.
+Para entregar por link, hospede index.html e logo.jpg em GitHub Pages. Para entregar por arquivo, envie o ZIP público. 
